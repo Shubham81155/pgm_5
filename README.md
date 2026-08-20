@@ -60,6 +60,12 @@ The project includes an instrumented test case for identification and verificati
 - **USN**: 25MCAR0120
 
 ## OUTPUT
-[Screen Recording 2026-08-20 105106.mp4](Screen%20recording/Screen%20Recording%202026-08-20%20105106.mp4)
-![Screenshot 2026-08-20 105206.png](Screen%20recording/Screenshot%202026-08-20%20105206.png)
-![Screenshot 2026-08-20 105313.png](Screen%20recording/Screenshot%202026-08-20%20105313.png)
+
+### 🎥 Screen Recording
+[▶ Play / Download Screen Recording Video](Screen%20recording/Screen%20Recording%202026-08-20%20105106.mp4)
+
+<video src="Screen%20recording/Screen%20Recording%202026-08-20%20105106.mp4" controls width="100%"></video>
+
+### 📸 Screenshots
+![Screenshot 1](Screen%20recording/Screenshot%202026-08-20%20105206.png)
+![Screenshot 2](Screen%20recording/Screenshot%202026-08-20%20105313.png)
